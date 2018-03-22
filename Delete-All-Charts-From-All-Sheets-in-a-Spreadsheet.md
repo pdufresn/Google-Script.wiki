@@ -1,5 +1,6 @@
-function RemoveAllCharts() {
 
+
+`function RemoveAllCharts() {
 var ss = SpreadsheetApp.getActive();
 var sheet = ss.getSheets()
 
@@ -11,5 +12,4 @@ for (var x in sheet) {
                                              sheet.removeChart(charts[i]);
                                             }
                       }
-  
-}
+}`
